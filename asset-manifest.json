@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/lf_sandbox/static/css/main.c4651efe.css",
+    "main.js": "/lf_sandbox/static/js/main.d4145441.js",
+    "static/js/453.d7999431.chunk.js": "/lf_sandbox/static/js/453.d7999431.chunk.js",
+    "index.html": "/lf_sandbox/index.html",
+    "main.c4651efe.css.map": "/lf_sandbox/static/css/main.c4651efe.css.map",
+    "main.d4145441.js.map": "/lf_sandbox/static/js/main.d4145441.js.map",
+    "453.d7999431.chunk.js.map": "/lf_sandbox/static/js/453.d7999431.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c4651efe.css",
+    "static/js/main.d4145441.js"
+  ]
+}
